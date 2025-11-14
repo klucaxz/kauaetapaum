@@ -2,10 +2,17 @@ using UnityEngine;
 
 public class Player : Personagem
 {
+    private SpriteRenderer spriteRenderer;
+    private Animator animator;
+    
+    private bool andando = false;
+    
+    public Transform arma;
    
     void Start()
     {
-        
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
     }
     
     void Update()
