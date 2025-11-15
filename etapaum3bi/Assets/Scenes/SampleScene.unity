@@ -427,33 +427,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &652107666 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 789750496712437976, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
-  m_PrefabInstance: {fileID: 3062161372659071918}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &652107678
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652107666}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: db9ff939d0e7c304f8a51391365f520e, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1595071686697358162
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -523,6 +496,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1957793148849449962, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
+      propertyPath: bala
+      value: 
+      objectReference: {fileID: 4851526391557670687, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
     - target: {fileID: 2613423447226869930, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.261
@@ -566,10 +543,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 789750496712437976, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 652107678}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
 --- !u!1001 &3890811872229658625
 PrefabInstance:
@@ -640,9 +614,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bala
       objectReference: {fileID: 0}
+    - target: {fileID: 4851526391557670687, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5237866248014917656, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.582
+      value: -1.171
       objectReference: {fileID: 0}
     - target: {fileID: 5237866248014917656, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
       propertyPath: m_LocalPosition.y
