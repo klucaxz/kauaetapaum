@@ -10,7 +10,7 @@ public class Arma : MonoBehaviour
    
    private float tempoDeDisparo = 0;
    
-   private Camera camera;
+   public Camera camera;
    public GameObject cursor;
    
    
