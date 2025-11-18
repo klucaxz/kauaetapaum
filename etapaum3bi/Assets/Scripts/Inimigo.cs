@@ -42,6 +42,32 @@ public class Inimigo : Personagem
   
     void Update()
     {
-        
+        andando = false;
+
+        if (getVida() > 0)
+        {
+            if (posicaoPlayer.position.x - transform.position.x > 0)
+            {
+                spriteRenderer.flipX = true;
+            }
+            
+            
+            if (posicaoPlayer.position.x - transform.position.x < 0)
+                {
+                spriteRenderer.flipX = false;
+                }
+
+            if (posicaoPlayer != null && Vector3.Distance(posicaoPlayer.position, transform.position) <= raioDeVisao)
+            {
+                Debug.Log("No raio de visão: " + posicaoPlayer.position);
+                
+                transform.position = Vector3.MoveTowards(transform.position, posicaoPlayer.transform.position, getVelocidade() * Time.deltaTime);
+                
+                andando = true;
+            }
+        }
+
+
+
     }
 }

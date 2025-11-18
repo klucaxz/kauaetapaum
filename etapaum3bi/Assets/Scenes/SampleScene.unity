@@ -496,10 +496,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 1957793148849449962, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
-      propertyPath: bala
-      value: 
-      objectReference: {fileID: 4851526391557670687, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
     - target: {fileID: 2613423447226869930, guid: 5ee1704f9c52af24987f9b7830bd67e9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.261
@@ -592,6 +588,10 @@ PrefabInstance:
     - target: {fileID: 1089347735778600196, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4651721078041438568, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
+      propertyPath: velocidade
+      value: 1.18
       objectReference: {fileID: 0}
     - target: {fileID: 8281026771405824546, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
       propertyPath: m_Name

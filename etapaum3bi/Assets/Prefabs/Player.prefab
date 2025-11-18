@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 5742810127239351288}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -540,6 +540,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   saidaDoTiro: {fileID: 6415462901986750324}
-  bala: {fileID: 0}
+  bala: {fileID: 4851526391557670687, guid: 85597d5ec96fca6469be61d6bce7bdeb, type: 3}
   intervaloDeDisparo: 0.2
+  camera: {fileID: 0}
   cursor: {fileID: 1871565161529605880}
