@@ -81,6 +81,7 @@ GameObject:
   - component: {fileID: 9062479266294215641}
   - component: {fileID: 7026578841062840406}
   - component: {fileID: 4651721078041438568}
+  - component: {fileID: 576559743223450008}
   m_Layer: 0
   m_Name: Inimigo1
   m_TagString: Inimigo
@@ -235,10 +236,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0776da53b579024fbeb25a656fecdef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidade: 5
+  velocidade: 1.18
   vida: 10
   energia: 100
   dano: 1
   raioDeVisao: 1
   visaoCollider2D: {fileID: 5534655861795569617}
   posicaoPlayer: {fileID: 0}
+--- !u!95 &576559743223450008
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8281026771405824546}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8436f9b9fbdb2cc4dbfa841fca5deb44, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

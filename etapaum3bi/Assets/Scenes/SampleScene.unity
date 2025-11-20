@@ -589,10 +589,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4651721078041438568, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
-      propertyPath: velocidade
-      value: 1.18
-      objectReference: {fileID: 0}
     - target: {fileID: 8281026771405824546, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
       propertyPath: m_Name
       value: Inimigo1

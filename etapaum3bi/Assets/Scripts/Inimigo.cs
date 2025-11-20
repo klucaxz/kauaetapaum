@@ -66,8 +66,33 @@ public class Inimigo : Personagem
                 andando = true;
             }
         }
+        
+        if (getVida() <= 0)
+        {
+            animator.SetTrigger(name: "Morte");
+        }
 
-
+        animator.SetBool(name: "Andando", andando);
+        
 
     }
+    
+    public void desative()
+    {
+        Destroy(gameObject);
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player") && getVida() > 0)
+        {
+            // causa dano no player
+            int novaVida = collision.gameObject.GetComponent<Personagem>().getVida() - getDano();
+            collision.gameObject.GetComponent<Personagem>().setVida(novaVida);
+
+            // zera a vida do inimigo
+            setVida(0);
+        }
+    }
+    
 }
