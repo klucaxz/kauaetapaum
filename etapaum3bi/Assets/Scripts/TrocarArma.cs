@@ -12,13 +12,13 @@ public class TrocarArma : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Keypad1))
+        if (Input.GetKeyDown(KeyCode.Alpha1))
         {
             arma1.SetActive(true);
             arma2.SetActive(false);
         }
         
-        if (Input.GetKeyDown(KeyCode.Keypad2))
+        if (Input.GetKeyDown(KeyCode.Alpha2))
         {
             arma1.SetActive(false);
             arma2.SetActive(true);

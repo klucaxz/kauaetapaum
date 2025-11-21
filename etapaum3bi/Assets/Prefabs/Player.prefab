@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 1625036882396291934}
   - component: {fileID: 3830021306773049196}
   - component: {fileID: 5742810127239351288}
+  - component: {fileID: 7693377975013645743}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -233,6 +234,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7693377975013645743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 789750496712437976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 401e700390c3758409afcc858e971681, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  arma1: {fileID: 5296824045874630691}
+  arma2: {fileID: 4486305366628973773}
 --- !u!1 &1871565161529605880
 GameObject:
   m_ObjectHideFlags: 0
@@ -368,7 +383,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6916355760831440153
 Transform:
   m_ObjectHideFlags: 0
@@ -474,7 +489,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1988795278029806244
 Transform:
   m_ObjectHideFlags: 0

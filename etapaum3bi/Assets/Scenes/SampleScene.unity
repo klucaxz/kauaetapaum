@@ -704,7 +704,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.699997, y: 0.0000038146973}
+  m_AnchoredPosition: {x: 28.699982, y: 0}
   m_SizeDelta: {x: -66.44, y: -26.98}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &629486483
@@ -1039,7 +1039,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -411.83, y: 262.25}
+  m_AnchoredPosition: {x: -411.82996, y: 262.25}
   m_SizeDelta: {x: -823.66, y: -524.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2020090557
@@ -1242,9 +1242,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2008936447877098152, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
-      propertyPath: sliderVidasRestantes
-      value: 
+    - target: {fileID: 3077267837763233814, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3077267837763233814, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5810872783499636897, guid: 6e0a9bce0b230e34aa534ee42a7fdd99, type: 3}
       propertyPath: m_Camera
