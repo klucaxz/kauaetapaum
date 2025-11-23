@@ -469,7 +469,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   saidaDoTiro: {fileID: 8771335831887576983}
   bala: {fileID: 7822000948945789082, guid: 8002f8a248da9944a8c56ac064e8431e, type: 3}
-  intervaloDeDisparo: 0.2
+  intervaloDeDisparo: 0.87
   camera: {fileID: 0}
   cursor: {fileID: 1871565161529605880}
 --- !u!1 &5296824045874630691
