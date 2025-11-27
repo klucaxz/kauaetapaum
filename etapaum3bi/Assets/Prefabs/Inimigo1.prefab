@@ -335,8 +335,8 @@ Transform:
   m_GameObject: {fileID: 4959955018677771093}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.00000047684, y: 0, z: 0}
+  m_LocalScale: {x: 1.8125, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1089347735778600196}
@@ -655,7 +655,7 @@ MonoBehaviour:
   vida: 10
   energia: 100
   dano: 1
-  raioDeVisao: 1
+  raioDeVisao: 32.6
   visaoCollider2D: {fileID: 5534655861795569617}
   posicaoPlayer: {fileID: 0}
   audioSource: {fileID: 0}
